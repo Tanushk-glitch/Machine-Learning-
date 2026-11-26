@@ -31,7 +31,7 @@ Churn rate: **26.5%** (imbalanced).
 | Churn precision | 0.65 |
 | Churn recall | 0.57 |
 
-Accuracy looks good, but the model still misses about 43% of actual churners. Improving recall is the main next step.
+
 
 ## Business recommendation
 Offer discounts or upgrades to move month-to-month customers onto annual contracts and auto-pay.
