@@ -30,7 +30,6 @@ Churn rate: **26.5%** (imbalanced).
 | Accuracy | 80.5% (baseline: 73.5%) |
 | Churn precision | 0.65 |
 | Churn recall | 0.57 |
-| ROC-AUC | add from notebook |
 
 Accuracy looks good, but the model still misses about 43% of actual churners. Improving recall is the main next step.
 
